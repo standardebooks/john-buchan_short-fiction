@@ -105,13 +105,14 @@ p span.i3{
 
 /* Header Footer in "The Watcher by the Treshold" */
 #the-watcher-by-the-threshold blockquote footer{
+	font-variant: small-caps;
 	margin-top: 1em;
 	text-align: center;
 }
 
 #the-watcher-by-the-threshold blockquote header{
+	font-variant: small-caps;
 	margin-bottom: 1em;
-	text-align: center;
 }
 
 /* Preface in "Sir Quixote */
